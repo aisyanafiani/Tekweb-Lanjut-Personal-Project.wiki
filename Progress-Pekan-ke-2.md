@@ -21,7 +21,7 @@ Pada pekan kedua ini, personal project yang diberi nama Online Absence telah sam
 
 
 5. Admin Dashboard
-Admin dashboard adalah tampilan selanjutnya dari dashboard, yaitu apabila class di click maka akan menampilkan tulisan 'Welcome To The Online Absence'.
+Admin dashboard adalah tampilan selanjutnya dari dashboard, yaitu apabila class di click maka akan menampilkan tulisan 'Welcome To Online Absence'.
 <img width="960" alt="admin dashboard" src="https://user-images.githubusercontent.com/84328024/121376109-736ae100-c96b-11eb-839e-8093e057e78c.png">
  
 

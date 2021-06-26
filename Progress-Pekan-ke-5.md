@@ -7,4 +7,31 @@ Pada pekan ke-5 ini perkembangan project yang dibuat telah mencapai 70% dari tot
 Ketiga folder tersebut terdapat di dalam folder utama Admin, ketiga folder tersebut di buat dengan tujuan agar dapat menampilkan product sesuai dengan yang tersedia pada halaman dashboard. 
 
 * tampilan dashboard
+![dashboard](https://user-images.githubusercontent.com/84328024/123517161-ad591880-d6c9-11eb-9c39-a1f940724336.png)
+
+* Tampilan product Teknologi Website Lanjut beserta kode program
+![tekweb](https://user-images.githubusercontent.com/84328024/123517177-bba73480-d6c9-11eb-87aa-6b465afbfb8a.png)
+![tekweb (2)](https://user-images.githubusercontent.com/84328024/123517159-aaf6be80-d6c9-11eb-8234-a422fd9e1823.png)
+
+* Tampilan product Pemrograman Visual beserta kode program
+![pemvis](https://user-images.githubusercontent.com/84328024/123517175-b518bd00-d6c9-11eb-8aee-2d3a3a232ec8.png)
+![pemvis (2)](https://user-images.githubusercontent.com/84328024/123517156-a7fbce00-d6c9-11eb-897d-0bff2a8813b3.png)
+
+* Tampilan product Sekuritas Komputer beserta kode program
+![sekuritas komputer](https://user-images.githubusercontent.com/84328024/123517166-afbb7280-d6c9-11eb-8993-92f63674fddc.png)
+![sk](https://user-images.githubusercontent.com/84328024/123517152-a5997400-d6c9-11eb-8e66-5969d9287976.png)
+
+
+2. Penambahan Background pada page Login, Register dan Forgot
+Penambahan background ini bertujuan untuk mempercantik dan agar menarik user untuk bergabung dengan website Online-Absence.
+Lampirannya sebagai berikut : 
+* Login Page
+* Register Page
+![register (2)](https://user-images.githubusercontent.com/84328024/123517206-e3969800-d6c9-11eb-8fb6-f7bc3333de05.png)
+
+* Forgot Page
+![forgot (2)](https://user-images.githubusercontent.com/84328024/123517179-c366d900-d6c9-11eb-9d60-0f8a302c106d.png)
+
+
+
 

@@ -26,6 +26,8 @@ Ketiga folder tersebut terdapat di dalam folder utama Admin, ketiga folder terse
 Penambahan background ini bertujuan untuk mempercantik dan agar menarik user untuk bergabung dengan website Online-Absence.
 Lampirannya sebagai berikut : 
 * Login Page
+![login (2)](https://user-images.githubusercontent.com/84328024/123517635-56a10e00-d6cc-11eb-9f06-4e20047af820.png)
+
 * Register Page
 ![register (2)](https://user-images.githubusercontent.com/84328024/123517206-e3969800-d6c9-11eb-8fb6-f7bc3333de05.png)
 
